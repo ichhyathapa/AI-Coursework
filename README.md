@@ -35,7 +35,8 @@ Hybrid Genetic Search:	Advanced benchmark
 
 
 # Dataset
-Larsen, J. (2025) Dynamic multi-period vehicle routing problem, Technical University of Denmark, CC BY licence. https://data.dtu.dk/articles/dataset/Dynamic_multi-period_vehicle_routing_problem/29532095
+Larsen, J. (2025) Dynamic multi-period vehicle routing problem, Technical University of Denmark, CC BY licence. 
+Link: https://data.dtu.dk/articles/dataset/Dynamic_multi-period_vehicle_routing_problem/29532095
 
 The main instance, Data101.txt, has 764 orders over 10 days.
 
